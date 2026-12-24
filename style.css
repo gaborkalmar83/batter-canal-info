@@ -1,0 +1,17 @@
+@font-face{font-family:Caprasimo;src:url(caprasimo.ttf);font-display:swap}
+@font-face{font-family:Nunito;src:url(nunito_semibold.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#FBF4E4 url(paper.webp);color:#26262A;font:18px/1.55 Nunito,system-ui,sans-serif}
+h1,h2{font-family:Caprasimo,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em;margin:0 0 .5em}
+h1{font-size:clamp(44px,8vw,84px)}h2{font-size:30px;margin-top:1.6em}
+a{color:#A5482F}
+header{min-height:88vh;color:#FBF4E4;background:linear-gradient(90deg,#14100ed9,#14100e33 60%,#14100e00),url(street.webp) center 45%/cover;display:flex;align-items:flex-end}
+header>div{max-width:640px;padding:48px 7vw 9vh}
+header p{font-size:21px;margin:0}
+main{max-width:1000px;margin:0 auto;padding:40px 24px 60px}
+.text{max-width:680px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:34px 0}
+.shots img{width:100%;height:auto;display:block;box-shadow:3px 6px 0 #26262a33}
+.shots img:nth-child(1){transform:rotate(-1.2deg)}.shots img:nth-child(3){transform:rotate(1deg)}
+footer{border-top:2px solid #26262a22;padding:22px 24px;text-align:center;font-size:16px}
+@media(max-width:640px){.shots{grid-template-columns:1fr;max-width:340px;margin:34px auto}}
